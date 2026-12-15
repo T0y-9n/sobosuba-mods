@@ -191,6 +191,23 @@
         "tag_prefix": "v",
         "asset": "SoboSuika{version}.zip"
       }
+    },
+    {
+      "id": "somuchsuba",
+      "name": "SoMuchSuba",
+      "version": "0.7.0",
+      "game_versions": [
+        "1.3.11"
+      ],
+      "summary": "Adds multiplayer modes with steam multiplayer.",
+      "author": "sylvieisnton",
+      "zip": "https://github.com/sylvieisnton/somuchsuba/releases/latest/download/somuchsuba.zip",
+      "sha256": "2d9f44b90bafdd774dcd731fea2f470648bf4ea50909df2cac7cdeaac735c657",
+      "source": {
+        "github": "sylvieisnton/somuchsuba",
+        "tag_prefix": "v",
+        "asset": "somuchsuba.zip"
+      }
     }
   ]
 }
